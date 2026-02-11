@@ -1,0 +1,90 @@
+/* ============================
+   全ウィジェット共通フォント
+   ============================ */
+* {
+    font-family: "APJapanesefontT";
+    font-size: 18px;
+    color: white;
+}
+
+/* ============================
+   タイトルバー（CSD）
+   ============================ */
+#headerbar {
+    color: black;
+}
+
+/* ============================
+   ファイル一覧の背景（半透明）
+   ============================ */
+#file-list {
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 5px;
+}
+
+/* ファイル名ラベル */
+#file-label {
+    color: white;
+}
+
+/* スクロール領域（薄めの半透明） */
+#file-scrolled {
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+/* ============================
+   ボタン
+   ============================ */
+button {
+    background-color: #333333;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+button:hover {
+    background-color: #444444;
+    color: white;
+}
+
+/* ============================
+   チェックボックス
+   ============================ */
+#check-box {
+    background-color: #444444;
+    border-color: #888888;
+    color: white;
+}
+
+/* ============================
+   ダイアログ背景（黒）
+   ============================ */
+dialog {
+    background-color: black;
+}
+
+/* ============================
+   吹き出し（白背景＋黒文字）
+   ============================ */
+#speech-bubble {
+    background-color: white;
+    color: black;
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 2px solid #ccc;
+    max-width: 260px;
+    position: relative;   /* ← 三角を出すために必須 */
+    font-family: "APJapanesefontT";
+    font-size: 18px;
+}
+
+/* 吹き出しの三角 */
+#speech-bubble::after {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 20px;
+    border-width: 12px;
+    border-style: solid;
+    border-color: transparent white transparent transparent;
+}
